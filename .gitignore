@@ -1,6 +1,21 @@
+# Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
 *$py.class
-*.xlsx
-.vscode/
-.idea/
+
+# Google API Credentials and Secrets (Protected)
+**/data/*.json
+**/*secret*.json
+**/*service_account*.json
+**/*token*.json
+.streamlit/secrets.toml
+
+# Binaries
+cloudflared.exe
+*.exe
+
+# Environment variables
+.env
+.venv
+env/
+venv/

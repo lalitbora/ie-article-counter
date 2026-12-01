@@ -1,0 +1,17 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# User tokens, secrets and credentials
+data/*.json
+*secret*.json
+*service_account*.json
+*token*.json
+.streamlit/secrets.toml
+
+# Environment variables
+.env
+.venv
+env/
+venv/
